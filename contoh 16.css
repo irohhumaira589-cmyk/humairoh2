@@ -1,0 +1,31 @@
+.jumbotron {
+    font-size: 20px;
+    padding: 60px;
+    background-color: red;
+    text-align: center;
+    color: black;
+}
+
+nav {
+    background-color: greenyellow;
+    padding: 5px;
+}
+
+nav a {
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    color: red;
+}
+
+nav a:hover {
+    font-weight: red;
+}
+
+nav li {
+    display: inline;
+    list-style-type: none;
+    margin-right: 20px;
+}
+
+  {
